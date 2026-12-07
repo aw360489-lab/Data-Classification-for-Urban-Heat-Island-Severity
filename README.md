@@ -49,6 +49,7 @@ Data Cleaning → Preprocessing → Model Training → Hyperparameter Tuning →
 ├── Notebook.ipynb    # Data preprocessing, training and evaluation
 ├── Answers.csv       # Classification predictions
 └── README.md         # Project documentation
+└── Report.pdf        # Project documentation
 ```
 
 ## Usage
